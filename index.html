@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Assignment</title>
+    <h1>Internal CSS</h1>
+
+    <style>
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .internal-box {
+            border: 2px solid green;
+            padding: 15px;
+            margin: 20px;
+            background-color: #e6ffe6;
+        }
+    </style>
+    <hr>
+    <h1> External CSS</h1>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 style="color: red; text-align: center;">
+        Welcome to My Webpage
+    </h1> 
+    <hr>
+    <h1>Above line is INLINE CSS</h1>
+
+    <h2>CSS Integration Example</h2>
+
+    <div class="internal-box">
+        This box is styled using INTERNAL (Document Level) CSS.
+    </div>
+
+    <div class="external-box">
+        This box is styled using EXTERNAL CSS.
+    </div>
+
+</body>
+</html>
